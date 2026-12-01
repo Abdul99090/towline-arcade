@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Towline — a night-harbour arcade game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #03161e;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 1.6));
+    height: min(100vh, calc(100vw / 1.6));
+    image-rendering: auto;
+    background: #04222e;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" aria-label="Towline arcade game"></canvas>
+<noscript>Towline needs JavaScript to play.</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
